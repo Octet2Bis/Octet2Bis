@@ -22,8 +22,9 @@ QA is the common thread: every sequence, page or agent I ship passes checks befo
 
 - **[Harness Agentic Workflow](https://github.com/Octet2Bis/Harness-Agentic-Workflow)**: agentic workflows that must prove their output. Agent → code checks → fresh-context judge → human go. Career, GTM, research and dev use cases, every outcome replayed offline.
 - **[Aevum](https://github.com/Octet2Bis/Aevum)**: iOS wellness app prototype and its web simulator; iOS/web data parity checked in CI.
+- **[Etiqora](https://maquettetiqora.vercel.app/)**: art direction, showcase site and shop for a Paris ready-to-wear brand (live mockup).
 - **[Homemade MailMerger](https://github.com/Octet2Bis/Homemade-MailMerger)**: local outreach studio; the audit that found 7 critical defects behind green tests, and the regression tests that now guard them.
 
 Open to Growth, RevOps / Sales Ops, CRM & Lifecycle, Marketing Automation, Product Ops and GTM roles. Full remote, Europe.
 
-Portfolio: [antoinelecerf.fit](https://antoinelecerf.fit)
+Portfolio: [antoinelecerf.fit](https://antoinelecerf.fit) · LinkedIn: [antoinelecerfisagoodfit](https://www.linkedin.com/in/antoinelecerfisagoodfit)
