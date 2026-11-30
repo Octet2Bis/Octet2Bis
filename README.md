@@ -3,7 +3,7 @@
 **Growth · RevOps · Marketing Automation | Ex-QA: I test what I ship**
 
 I build the processes, data and tools behind acquisition and sales, and I test them before they go out.
-Today Growth Marketing Manager at Scorp-io: one unified lead base, written sales processes, configured tools, onboarding for every new sales hire.
+Today Growth Marketing Manager at Scorp-io: one unified lead base, written sales processes, configured tools.
 Path: customer support → UX design → web development → QA → growth.
 
 | What I do | Tools |
