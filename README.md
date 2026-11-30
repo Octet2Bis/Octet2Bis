@@ -7,13 +7,13 @@ Path: customer support → UX design → web development → QA → growth.
 
 | | What I do | Tools |
 |---|---|---|
-| 🚀 | **GTM & RevOps**: sales process, CRM structure, data unification and quality | HubSpot, Pipedrive, BigQuery, SQL |
-| 📤 | **Outbound**: enrichment, sequences, deliverability | Lemlist, Apollo, Cognism, Hunter |
-| 📣 | **Acquisition & content**: paid ads, SEO and AI search, landing pages, art direction | Meta Ads, Google Ads, Semrush, Figma |
+| 🚀 | **GTM & RevOps**: sales process, CRM structure, data unification and quality | HubSpot, Pipedrive, Attio, Google Cloud, BigQuery, PostgreSQL, SQL, Clay, Apify |
+| 🤖 | **Automation & AI agents**: multi-model workflows with token cost under control | n8n, Make, Zapier, Python, Claude Code, Antigravity, Archon, ICM |
+| 📤 | **Outbound**: enrichment, sequences, deliverability | Lemlist, Apollo, Cognism, Hunter, Firecrawl, SPF/DKIM/DMARC & SpamAssassin |
+| 📣 | **Acquisition & content**: paid ads, SEO and AI search, landing pages, art direction | Meta Ads, Google Ads, Semrush, Screaming Frog, Luma AI, ElevenLabs, Weave |
 | 💬 | **Lifecycle & CX**: onboarding, nurturing, customer journeys | Brevo, Mailchimp, Zendesk |
-| 📊 | **Data & tracking**: tracking plans, attribution, dashboards | GA4, Tag Manager, PostHog, Looker Studio |
-| 🤖 | **Automation & AI agents**: multi-model workflows with token cost under control | n8n, Make, Zapier, Python, APIs, Claude Code |
-| 🎨 | **Product & UX**: funnel design, user research, prototypes and shipped apps | Figma, React |
+| 📊 | **Data & tracking**: tracking plans, attribution, dashboards | GA4, Tag Manager, PostHog, Looker Studio, Amplitude, Hotjar |
+| 🎨 | **Product & UX**: funnel design, user research, prototypes and shipped apps | Figma, Miro, Whimsical |
 | 🧪 | **QA**: acceptance testing, regression, API and automated tests, accessibility | Postman, Playwright, Jira, Xray |
 
 QA is the common thread: every sequence, page or agent I ship passes checks before it leaves.
