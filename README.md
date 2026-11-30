@@ -19,7 +19,7 @@ QA is the common thread: every sequence, page or agent I ship passes checks befo
 
 ### Selected work
 
-- **[MailMerger](https://github.com/Octet2Bis/Homemade-MailMerger)**: small B2B outreach without burning the domain. Every address is proven before sending, the campaign is scored for spam, sends go out at a human pace from your own Gmail. An audit found 7 critical defects in v1; each one is now locked by a regression test.
+- **[MailMerger](https://github.com/Octet2Bis/Homemade-MailMerger)**: small B2B outreach without burning the domain. Every address is proven before sending, the campaign is scored for spam, sends go out at a human pace from your own Gmail. 28 regression tests guard every step, in CI.
 - **[Harness Agentic Workflow](https://github.com/Octet2Bis/Harness-Agentic-Workflow)**: AI agents that cannot ship unchecked work. Code checks, then an independent judge, then a human go before anything leaves: outbound sequences, company dossiers, landing pages, design systems, research. Also runs my own job search as an outbound pipeline.
 - **[Aevum](https://github.com/Octet2Bis/Aevum)**: a wellness app from voice-of-customer research to a [live demo](https://octet2bis.github.io/Aevum/): positioning from r/nosurf posts, retention loop, App Store listing written.
 - **[Etiqora](https://maquettetiqora.vercel.app/)**: art direction, showcase site and shop for a Paris ready-to-wear brand (live mockup).
