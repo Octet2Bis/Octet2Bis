@@ -24,6 +24,6 @@ Path: customer support → UX design → web development → QA → growth.
 - **[Aevum](https://github.com/Octet2Bis/Aevum)**: a wellness app from voice-of-customer research to a [live demo](https://octet2bis.github.io/Aevum/): positioning from r/nosurf posts, retention loop, App Store listing written.
 - **[Etiqora](https://maquettetiqora.vercel.app/)**: art direction, showcase site and shop for a Paris ready-to-wear brand (live mockup).
 
-Open to Growth, RevOps / Sales Ops, CRM & Lifecycle, Marketing Automation, Product Ops and GTM roles in Europe, remote.
+Open to Growth, RevOps / Sales Ops, CRM & Lifecycle, Marketing Automation, Product Ops and GTM roles in Europe.
 
 Portfolio: [antoinelecerf.fit](https://antoinelecerf.fit) · LinkedIn: [antoinelecerfisagoodfit](https://www.linkedin.com/in/antoinelecerfisagoodfit)
