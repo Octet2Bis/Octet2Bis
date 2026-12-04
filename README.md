@@ -8,12 +8,14 @@ Path: customer support → UX design → web development → QA → growth.
 
 | What I do | Tools |
 |---|---|
-| **GTM & RevOps**: sales process, CRM structure, data unification, enrichment, scoring, intent signals | HubSpot, BigQuery, SQL, Apollo, Cognism |
-| **Automation & AI agents**: multi-model workflows with token cost under control | n8n, Zapier, webhooks, Claude Code, Archon |
-| **Outbound & email**: segmented sequences, A/B tests, deliverability | Lemlist, Brevo, HubSpot, SPF / DKIM / DMARC |
-| **Acquisition**: landing pages per segment, paid ads, reporting | Meta Ads, Google Ads, Looker Studio |
-| **Analytics**: tracking and product analytics | GA4, PostHog, Hotjar |
-| **QA**: acceptance, regression and automated tests | Playwright, Postman, Jira |
+| 🚀 **GTM & RevOps**: sales process, CRM structure, data unification and quality | HubSpot, Pipedrive, Attio, Google Cloud, BigQuery, PostgreSQL, SQL, Clay, Apify |
+| 🤖 **Automation & AI agents**: multi-model workflows with token costs under control | n8n, Make, Zapier, Python, Claude Code, Antigravity, Archon, ICM |
+| 📤 **Outbound**: enrichment, sequences, deliverability | Lemlist, Apollo, Cognism, Hunter, Firecrawl, SPF / DKIM / DMARC & SpamAssassin |
+| 📣 **Acquisition & content**: paid ads, SEO / GEO, landing pages, art direction | Meta Ads, Google Ads, Semrush, Screaming Frog, Luma AI, ElevenLabs, Weave |
+| 💬 **Lifecycle & CX**: inbound, nurturing, onboarding | Brevo, Mailchimp, Zendesk |
+| 📊 **Data & tracking**: tracking plans, attribution, dashboards | GA4, Tag Manager, PostHog, Looker Studio, Amplitude, Hotjar |
+| 🎨 **Product & UX**: funnel design, user research, prototypes | Figma, Miro, Whimsical |
+| 🧪 **QA**: acceptance testing, regression tests, API and automated tests, accessibility | Postman, Playwright, Jira, Xray |
 
 ### Selected work
 
